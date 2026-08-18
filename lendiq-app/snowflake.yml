@@ -1,0 +1,15 @@
+definition_version: "2.1"
+type: snowflake-app
+
+entities:
+  lendiq_app:
+    type: application-service
+    identifier:
+      name: lendiq_app
+    artifacts:
+      - app.yml
+      - .next/
+      - public/
+      - package.json
+      - package-lock.json
+      - node_modules/

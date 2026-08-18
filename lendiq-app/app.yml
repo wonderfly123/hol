@@ -1,0 +1,11 @@
+install:
+  commands:
+    - ["npm", "ci", "--include=dev"]
+
+run:
+  command: ["node", ".next/standalone/server.js"]
+
+profile:
+  label: "LendIQ"
+  description: "Proactive lending portfolio analytics for financial institutions"
+  icon: "./public/icon.svg"
